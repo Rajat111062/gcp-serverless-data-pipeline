@@ -1,5 +1,7 @@
 # GCP Serverless Data Pipeline
 
+
+
 A portfolio project by **Rajat Sahu**, Data Engineer (GCP & AWS | Python, SQL, dbt, Airflow), showing how I design and deliver serverless cloud data pipelines end to end — from a client requirement to a production-ready, documented delivery.
 
 > All code, schemas and examples in this repository are generic and illustrative. No company or client confidential data, credentials or proprietary logic is included.
@@ -45,6 +47,9 @@ flowchart LR
 - **Data quality built in:** dbt tests (unique, not-null, relationships, freshness), row-count reconciliation and alerting.
 - **Secure by design:** least-privilege IAM, secrets in Secret Manager, encryption at rest/in transit, PII masking where required.
 - **Observable:** structured logging, pipeline run metadata, failure alerts and SLA dashboards.
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+
+![Serverless data pipeline architecture](media-generation-rajat-linkedin-banner-visual-0-a4e12bcb-3759-40d7-850c-075ff884cf10.jpg)
 
 ## 🛠️ Tech stack
 
